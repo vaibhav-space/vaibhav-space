@@ -812,10 +812,10 @@
 <g transform="translate(0 89)"><animateTransform type="translate" attributeName="transform" dur="12s" repeatCount="indefinite" keyTimes="0;.21;.33;.54;.66;.87;1" values="146 -26;146 -26;153 80;153 80;0 89;0 89;146 -26"/>
 <circle r="18" fill="url(#light)" opacity=".65"/><circle r="5" fill="url(#node)" stroke="#bdfeff"/>
 </g>
-</g></g><g text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#edf7ff">
-<text class="motion" x="835" y="264" opacity="0">I question assumptions.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.21;.33;.54;.66;.87;1" values="1;1;0;0;0;0;1"/></text>
-<text class="motion" x="835" y="264" opacity="0">I trace how things connect.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.21;.33;.54;.66;.87;1" values="0;0;1;1;0;0;0"/></text>
-<text class="motion" x="835" y="264" opacity="0">I simplify the design.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.21;.33;.54;.66;.87;1" values="0;0;0;0;1;1;0"/></text>
+</g></g><g text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="35" font-weight="500" fill="#edf7ff">
+<text class="motion" x="835" y="264" opacity="0">I question assumptions.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.24;.27;.94;.97;1" values="1;1;0;0;1;1"/></text>
+<text class="motion" x="835" y="264" opacity="0">I map dependencies.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.28;.31;.57;.60;1" values="0;0;1;1;0;0"/></text>
+<text class="motion" x="835" y="264" opacity="0">I simplify the design.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.61;.64;.90;.93;1" values="0;0;1;1;0;0"/></text>
 <text class="still" x="835" y="264">I simplify the design.</text></g><g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
 <text x="51" y="158" font-size="80" font-weight="700" letter-spacing="-3.8" fill="#fafbff">Vaibhav Dubey</text>
 <text x="56" y="210" font-size="31" fill="#bcd4ff">Backend &amp; Applied AI Engineer</text></g></svg>
