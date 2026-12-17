@@ -12,9 +12,9 @@ I also shared the [skills and review workflow](https://github.com/vaibhav-space/
 
 **A shared backend for five mobile apps.** I led the move from PHP to TypeScript and PostgreSQL. We cached learner progress in Redis and cut API latency from **2.5 seconds to 200 milliseconds**.
 
-**AI agents for retail operations.** I built an MCP server with **48 schema-validated tools** and safeguards against permanent deletion. I also used LangGraph to coordinate 17 tools for invoicing, orders, and catalog creation.
+**AI agents for retail operations.** I built an MCP server with **70 schema-validated tools** and safeguards against permanent deletion. I also used LangGraph to coordinate 17 tools for invoicing, orders, and catalog creation.
 
-**Marketplace publishing.** My Node.js pipeline published **250,000+ eBay listings**. BullMQ and Redis handled retries and kept requests within API rate limits.
+**Marketplace publishing.** My Node.js pipeline published **350,000+ eBay listings**. BullMQ and Redis handled retries and kept requests within API rate limits.
 
 ## [SmartRoute](https://github.com/vaibhav-space/SmartRoute) · Open-source LLM gateway
 
